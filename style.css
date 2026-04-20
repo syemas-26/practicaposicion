@@ -1,0 +1,36 @@
+body{margin:0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+header{background-color: lightblue;
+    padding: 20px;
+    text-align: center;
+}
+nav{list-style: none;
+margin: 0;
+padding: 10px;
+display: flex;}
+nav ul li{margin-right: 15px;}
+nav ul li a {color:white;
+text-decoration: none;
+}
+section{
+    position: relative;
+    margin: 20px;
+    width: 60%;
+    background-color:#f4f4f4;
+    padding: 20px;
+}
+aside{position: absolute;
+top: 200px;
+right: 20px;
+width: 25%;
+background-color: lightgray;
+padding: 20px;
+}
+footer{position: fixed;
+bottom: 0;
+width:100%;
+background-color: black;
+text-align:centre;
+padding: 10px;
+}
